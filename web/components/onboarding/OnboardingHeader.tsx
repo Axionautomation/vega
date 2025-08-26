@@ -84,7 +84,18 @@ export const OnboardingHeader = ({ children }: OnboardingHeaderProps) => {
     return (
       <div className="flex min-h-screen w-full flex-col">
         <div className="flex flex-1 items-center justify-center">
-          <LoadingAnimation />
+          <div className="flex flex-col items-center space-y-4">
+            <Image
+              src="/static/vega-icon.svg"
+              alt="Vega Icon"
+              width={80}
+              height={80}
+              className="animate-pulse"
+            />
+            <p className="text-lg font-medium text-gray-900 dark:text-gray-100">
+              Setting up your account...
+            </p>
+          </div>
         </div>
       </div>
     );
@@ -97,7 +108,7 @@ export const OnboardingHeader = ({ children }: OnboardingHeaderProps) => {
           <div className="flex-shrink-0">
             <Image
               src="/static/helicone-icon.svg"
-              alt="Helicone Logo"
+              alt="Vega by Axion Logo"
               width={20}
               height={20}
             />

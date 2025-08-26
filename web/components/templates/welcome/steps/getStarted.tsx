@@ -27,14 +27,14 @@ const GetStarted = (props: GetStartedProps) => {
       )}
     >
       <Image
-        src="/static/logo-clear.png"
+        src="/static/vega-logo-simple.svg"
         width={120}
         height={120}
-        alt="Helicone Logo"
+        alt="Vega Logo"
         className="rounded-xl"
       />
       <p className="mt-4 text-2xl font-semibold md:text-5xl">
-        Welcome to Helicone
+        Welcome to Vega
       </p>
       <p className="text-md mt-5 font-light text-gray-500 md:text-lg">
         The easiest way to monitor your LLM-powered applications at scale

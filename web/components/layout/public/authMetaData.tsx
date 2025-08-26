@@ -23,12 +23,12 @@ const AuthMetaData = (props: AuthMetaDataProps) => {
 
   const descriptionFinal =
     description ||
-    "Monitoring usage and costs for language models shouldn't be a hassle. With Helicone, you can focus on building your product, not building and maintaining your own analytics solution.";
+    "Monitoring usage and costs for language models shouldn't be a hassle. With Vega by Axion, you can focus on building your product, not building and maintaining your own analytics solution.";
 
   return (
     <>
       <Head>
-        <title>{`${title} - Helicone`}</title>
+        <title>{`${title} - Vega by Axion`}</title>
         {/* Update the favicon path based on the environment */}
         <link rel="icon" href={faviconPath} />
         <meta property="og:title" content={title} />

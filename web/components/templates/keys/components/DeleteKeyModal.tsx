@@ -19,10 +19,10 @@ const DeleteKeyModal = ({
     <ThemedModal open={open} setOpen={setOpen}>
       <div className="flex w-full flex-col gap-4">
         <p className="text-lg font-semibold text-gray-900 dark:text-gray-100">
-          Delete Helicone Key
+          Delete Vega by Axion Key
         </p>
         <p className="w-[400px] whitespace-pre-wrap text-sm text-gray-500">
-          This Helicone key will be deleted from your account. You will no
+          This Vega by Axion key will be deleted from your account. You will no
           longer be able to use this for your API requests. Are you sure you
           want to delete this key permanently?
         </p>

@@ -89,7 +89,7 @@ const QuickstartPage = () => {
 
   const steps = [
     {
-      title: "Create Helicone API key",
+      title: "Create Vega by Axion API key",
       description: "Create key",
       link: "/settings/api-keys",
     },
@@ -110,7 +110,7 @@ const QuickstartPage = () => {
       <div className="mx-auto mt-4 w-full max-w-4xl items-start">
         <H2>Quickstart</H2>
         <P className="mt-2 text-sm text-muted-foreground">
-          Get started with Helicone in 3 simple steps
+          Get started with Vega by Axion in 3 simple steps
         </P>
       </div>
 

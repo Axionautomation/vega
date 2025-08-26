@@ -1,8 +1,8 @@
 import { useOrg } from "@/components/layout/org/organizationContext";
-import LoadingAnimation from "@/components/shared/loadingAnimation";
 import { useRouter } from "next/router";
 import { useEffect } from "react";
-// import "prismjs/themes/prism.css";
+import Image from "next/image";
+
 const Welcome = () => {
   const org = useOrg();
   const router = useRouter();
@@ -10,7 +10,23 @@ const Welcome = () => {
   useEffect(() => {
     router.push("/onboarding");
   }, [org, router]);
-  return <LoadingAnimation title="Just setting up your account..." />;
+  
+  return (
+    <div className="flex h-screen flex-col items-center justify-center">
+      <div className="flex flex-col items-center space-y-4">
+        <Image
+          src="/static/vega-icon.svg"
+          alt="Vega Icon"
+          width={80}
+          height={80}
+          className="animate-pulse"
+        />
+        <p className="text-lg font-medium text-gray-900 dark:text-gray-100">
+          Just setting up your account...
+        </p>
+      </div>
+    </div>
+  );
 };
 
 export default Welcome;

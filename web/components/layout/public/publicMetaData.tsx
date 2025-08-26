@@ -8,9 +8,9 @@ interface PublicMetaDataProps {
 
 export const faqs = [
   {
-    question: "Is there a latency impact to my requests with Helicone's Proxy?",
+    question: "Is there a latency impact to my requests with Vega by Axion's Proxy?",
     answer:
-      "Helicone leverages Cloudflare’s global network of servers as proxies for efficient web traffic routing. Cloudflare workers maintain extremely low latency through their worldwide distribution. This results in a fast and reliable proxy for your LLM requests with less than a fraction of a millisecond of latency impact.",
+      "Vega by Axion leverages Cloudflare's global network of servers as proxies for efficient web traffic routing. Cloudflare workers maintain extremely low latency through their worldwide distribution. This results in a fast and reliable proxy for your LLM requests with less than a fraction of a millisecond of latency impact.",
   },
   {
     question: "Do you offer a self-hosted or manage-hosted solution?",
@@ -18,9 +18,9 @@ export const faqs = [
       "Our recommended solution is to use our cloud service, but we do offer a dedicated manage-hosted solution for enterprise customers. Please contact us at sales@helicone.ai for more information.",
   },
   {
-    question: "I do not want to use the proxy, can I still use Helicone?",
+    question: "I do not want to use the proxy, can I still use Vega by Axion?",
     answer:
-      "Yes, you can use Helicone without the proxy. We have packages for Python and Node.js that you can use to send data to Helicone. Visit our documentation page to learn more.",
+      "Yes, you can use Vega by Axion without the proxy. We have packages for Python and Node.js that you can use to send data to Vega by Axion. Visit our documentation page to learn more.",
   },
   // More questions...
 ];
@@ -40,11 +40,11 @@ const PublicMetaData = (props: PublicMetaDataProps) => {
   return (
     <>
       <Head>
-        <title>{`Helicone - Open-Source Generative AI Platform for Developers`}</title>
+        <title>{`Vega by Axion - Open-Source Generative AI Platform for Developers`}</title>
         {/* Update the favicon path based on the environment */}
         <link rel="icon" href={faviconPath} />
         <link rel="canonical" href="https://www.helicone.ai/" />
-        <meta property="og:title" content={"Helicone"} />
+        <meta property="og:title" content={"Vega by Axion"} />
         <meta content="https://helicone.ai" property="og:url" />
         <meta name="description" content={description} />
         <meta property="og:description" content={description} />
@@ -59,11 +59,11 @@ const PublicMetaData = (props: PublicMetaDataProps) => {
             "@context": "http://schema.org",
             "@type": "WebSite",
             url: "https://www.helicone.ai",
-            name: "Helicone",
+            name: "Vega by Axion",
             description: "Observability platform for LLM-developers",
             publisher: {
               "@type": "Organization",
-              name: "Helicone",
+              name: "Vega by Axion",
               url: "https://www.helicone.ai",
               logo: "https://www.helicone.ai/static/logo.webp",
               contactPoint: {

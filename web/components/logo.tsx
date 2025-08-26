@@ -3,10 +3,10 @@ import Image from "next/image";
 export function Logo() {
   return (
     <Image
-      src="/assets/logo.svg"
+      src="/assets/vega-logo.svg"
       height={35}
       width={35}
-      alt="Helicone logo - AI developers' LLM observability and monitoring platform"
+      alt="Vega by Axion logo - AI developers' LLM observability and monitoring platform"
     />
   );
 }

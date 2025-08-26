@@ -1,5 +1,5 @@
-import LoadingAnimation from "@/components/shared/loadingAnimation";
 import { useHeliconeAuthClient } from "@/packages/common/auth/client/AuthClientFactory";
+import Image from "next/image";
 import { GetServerSidePropsContext } from "next";
 import { env } from "next-runtime-env";
 import { useRouter } from "next/router";
@@ -92,13 +92,21 @@ const SignIn = ({
       description={
         "How developers build AI applications. Get observability, tooling, fine-tuning, and evaluations out of the box."
       }
-      ogImageUrl={"https://www.helicone.ai/static/helicone-og.webp"}
+      ogImageUrl={"/static/vega-logo-simple.svg"}
     >
       <div>
         {heliconeAuthClient.user?.id ? (
           <div className="flex h-screen flex-col items-center justify-center">
-            <LoadingAnimation />
-            <h1 className="text-4xl font-semibold">Getting your dashboard</h1>
+            <div className="flex flex-col items-center space-y-4">
+              <Image
+                src="/static/vega-icon.svg"
+                alt="Vega Icon"
+                width={80}
+                height={80}
+                className="animate-pulse"
+              />
+              <h1 className="text-4xl font-semibold">Getting your dashboard</h1>
+            </div>
           </div>
         ) : (
           <AuthForm
@@ -197,7 +205,7 @@ export const getServerSideProps = async (
     process.env.NEXT_PUBLIC_APP_URL ||
     (process.env.NODE_ENV === "development"
       ? "http://localhost:3000"
-      : "https://us.helicone.ai");
+      : "https://us.vega.ai");
   return {
     redirect: {
       destination: `${appUrl}/signin`,

@@ -36,7 +36,7 @@ const SidebarQuickstepCard = () => {
           isCompleted={hasKeys ?? false}
           isActive={!hasKeys}
         >
-          Create Helicone API key
+          Create Vega by Axion API key
         </QuickstartStep>
         <QuickstartStep
           stepNumber={2}

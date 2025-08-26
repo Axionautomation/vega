@@ -105,7 +105,7 @@ export default function MyApp({ Component, pageProps }: AppPropsWithLayout) {
               <DndProvider backend={HTML5Backend}>
                 <OrgContextProvider>
                   <FilterProvider>
-                    <ThemeProvider attribute="class" defaultTheme="light">
+                    <ThemeProvider attribute="class" defaultTheme="dark">
                       <TooltipProvider>
                         <div className={inter.className}>
                           {getLayout(<Component {...pageProps} />)}

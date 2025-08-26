@@ -16,11 +16,7 @@ export default function ThemeProvider({
   return (
     <NextThemesProvider
       {...props}
-      forcedTheme={
-        pathname?.includes("/signup") || pathname?.includes("/signin")
-          ? "light"
-          : undefined
-      }
+      forcedTheme={undefined}
     >
       {children}
     </NextThemesProvider>

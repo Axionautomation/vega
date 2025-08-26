@@ -42,7 +42,7 @@ const SignUp = () => {
       description={
         "How developers build AI applications. Get observability, tooling, fine-tuning, and evaluations out of the box. "
       }
-      ogImageUrl={"https://www.helicone.ai/static/helicone-og.webp"}
+      ogImageUrl={"/static/vega-logo-simple.svg"}
     >
       {demo === "true" && <InfoBanner />}
 
@@ -160,7 +160,7 @@ export const getServerSideProps = async (
     process.env.NEXT_PUBLIC_APP_URL ||
     (process.env.NODE_ENV === "development"
       ? "http://localhost:3000"
-      : "https://us.helicone.ai");
+      : "https://us.vega.ai");
   return {
     redirect: {
       destination: `${appUrl}/signin`,

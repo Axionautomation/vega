@@ -131,7 +131,7 @@ export const ONBOARDING_STEPS: Record<OnboardingStepLabel, OnboardingStep> = {
       additionalData: (
         <OnboardingPopoverAccordion
           icon={<MessageCircleQuestionIcon className="h-4 w-4" />}
-          title="How to send requests to Helicone? "
+          title="How to send requests to Vega by Axion? "
           button={{
             text: "Doc",
             link: "https://docs.helicone.ai/getting-started/quick-start",
@@ -139,7 +139,7 @@ export const ONBOARDING_STEPS: Record<OnboardingStepLabel, OnboardingStep> = {
         >
           <p>
             If you are using the proxy method (recommended), simply add one line
-            of code to start sending requests to Helicone.{" "}
+            of code to start sending requests to Vega by Axion.{" "}
             <span className="text-blue-700">Available for any providers.</span>
           </p>
         </OnboardingPopoverAccordion>
@@ -181,7 +181,7 @@ export const ONBOARDING_STEPS: Record<OnboardingStepLabel, OnboardingStep> = {
       additionalData: (
         <OnboardingPopoverAccordion
           icon={<MessageCircleQuestionIcon className="h-4 w-4" />}
-          title="How do I track sessions in Helicone? "
+          title="How do I track sessions in Vega by Axion? "
           button={{
             text: "Doc",
             link: "https://docs.helicone.ai/features/sessions",
@@ -216,7 +216,7 @@ export const ONBOARDING_STEPS: Record<OnboardingStepLabel, OnboardingStep> = {
       additionalData: (
         <OnboardingPopoverAccordion
           icon={<MessageCircleQuestionIcon className="h-4 w-4" />}
-          title="How do I track my prompts in Helicone? "
+          title="How do I track my prompts in Vega by Axion? "
           button={{
             text: "Doc",
             link: "https://docs.helicone.ai/features/prompts",

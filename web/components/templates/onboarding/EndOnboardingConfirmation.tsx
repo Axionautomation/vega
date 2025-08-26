@@ -21,7 +21,7 @@ const EndOnboardingConfirmation = ({
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogContent className="z-[10002]">
         <DialogHeader>
-          <DialogTitle>🏁 Ready to integrate with Helicone?</DialogTitle>
+          <DialogTitle>🏁 Ready to integrate with Vega by Axion?</DialogTitle>
         </DialogHeader>
         <DialogDescription>
           Don&apos;t worry, you can access this organization anytime from the

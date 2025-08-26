@@ -40,8 +40,8 @@
     --subdued-foreground: 220 20% 35%; /* hsl(220, 20%, 35%) */
 
     /* Accent Colors */
-    --accent: 210 40% 96%; /* hsl(210, 40%, 96%) */
-    --accent-foreground: 222 47% 11%; /* hsl(222, 47%, 11%) */
+    --accent: 217 33% 17%; /* hsl(217, 33%, 17%) - darker blue */
+    --accent-foreground: 210 40% 98%; /* hsl(210, 40%, 98%) */
 
     /* Destructive Colors */
     --destructive: 0 72% 51%; /* hsl(0, 72%, 51%) */
@@ -108,7 +108,7 @@
     --subdued-foreground: 215 25% 80%; /* hsl(215, 25%, 80%) */
 
     /* Accent Colors */
-    --accent: 217 33% 17%; /* hsl(217, 33%, 17%) */
+    --accent: 220 40% 12%; /* hsl(220, 40%, 12%) - darker blue for dark mode */
     --accent-foreground: 210 40% 98%; /* hsl(210, 40%, 98%) */
 
     /* Destructive Colors */

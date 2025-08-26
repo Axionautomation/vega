@@ -36,7 +36,19 @@
       "WebFetch(domain:gist.github.com)",
       "Bash(gh run list:*)",
       "Bash(gh run view:*)",
-      "Bash(gh run watch:*)"
+      "Bash(gh run watch:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(yarn install)",
+      "Bash(docker-compose ps:*)",
+      "Bash(psql:*)",
+      "Bash(cd:*)",
+      "Bash(yarn dev)",
+      "Bash(yarn dev:*)",
+      "Bash(curl:*)",
+      "Bash(docker stop:*)",
+      "Bash(git --version)",
+      "Bash(cd:*)",
+      "Bash(cd:*)"
     ],
     "deny": []
   }

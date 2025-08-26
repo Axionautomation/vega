@@ -14,21 +14,13 @@ const ProducthuntSupportModal: React.FC<ProducthuntModalProps> = ({
   open,
   setOpen,
 }) => {
-  const handleProductHuntClick = () => {
-    Cookies.set("visitedProductHunt", "true", { expires: 1 });
-    window.open(
-      "https://www.producthunt.com/leaderboard/daily/2024/8/22",
-      "_blank",
-    );
-    setOpen(false);
-  };
 
   return (
     <ThemedModal open={open} setOpen={setOpen}>
       <div className="flex w-[374px] flex-col items-start space-y-6 text-left">
         <div className="flex w-full items-center justify-between">
           <div className="text-2xl font-bold text-gray-900 dark:text-white">
-            We need your help! 🫶
+            Welcome to Vega! 🚀
           </div>
           <XMarkIcon
             className="h-6 w-6 cursor-pointer text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"
@@ -37,32 +29,12 @@ const ProducthuntSupportModal: React.FC<ProducthuntModalProps> = ({
         </div>
 
         <p className="text-gray-600 dark:text-gray-300">
-          We just launched on Product Hunt today and would love your support!
+          Welcome to Vega by Axion! We're excited to have you here.
         </p>
 
         <p className="text-gray-600 dark:text-gray-300">
-          We are giving away $500 in credit to all new Growth users.
-          <span className="font-semibold text-[#FF6154] dark:text-white">
-            {" "}
-            To see the code, please give us an upvote!
-          </span>
+          Get started with our AI observability platform and monitor your LLM applications with ease.
         </p>
-        <a
-          href="#"
-          onClick={(e) => {
-            e.preventDefault();
-            handleProductHuntClick();
-          }}
-          tabIndex={-1}
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=475050&theme=light"
-            alt="Helicone&#0032;AI - Open&#0045;source&#0032;LLM&#0032;Observability&#0032;for&#0032;Developers | Product Hunt"
-            width="190"
-            height="60"
-          />
-        </a>
       </div>
     </ThemedModal>
   );
@@ -85,7 +57,7 @@ const UpgradeOfferModal: React.FC<ProducthuntModalProps> = ({
       <div className="flex w-[374px] flex-col items-start space-y-6 text-left">
         <div className="flex w-full items-center justify-between">
           <div className="text-2xl font-bold text-gray-900 dark:text-white">
-            Launch Promo 🎉
+            Welcome to Vega! 🚀
           </div>
           <XMarkIcon
             className="h-6 w-6 cursor-pointer text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"
@@ -94,23 +66,19 @@ const UpgradeOfferModal: React.FC<ProducthuntModalProps> = ({
         </div>
 
         <p className="text-gray-600 dark:text-gray-300">
-          Get $500 in credit when you upgrade to Growth today. Use code{" "}
-          <span className="font-semibold text-[#FF6154] dark:text-white">
-            PHUNT500
-          </span>{" "}
-          at checkout.
+          Welcome to Vega by Axion! We're excited to have you on board.
         </p>
 
         <p className="text-sm italic text-gray-500 dark:text-gray-400">
-          *The credit expires in 6 months.
+          Your AI observability platform is ready to help you build better AI applications.
         </p>
 
         <button
           onClick={handleUpgradeClick}
           tabIndex={-1}
-          className="rounded-md bg-[#FF6154] px-6 py-3 text-white transition-colors hover:bg-[#E55A4D]"
+          className="rounded-md bg-sky-500 px-6 py-3 text-white transition-colors hover:bg-sky-600"
         >
-          Upgrade
+          Get Started
         </button>
       </div>
     </ThemedModal>
@@ -120,23 +88,10 @@ const UpgradeOfferModal: React.FC<ProducthuntModalProps> = ({
 export const ProducthuntLaunchCard: React.FC = () => {
   return (
     <div>
-      <h2 className="mb-4 text-sm font-medium">Product Hunt Launch! 🎉</h2>
+      <h2 className="mb-4 text-sm font-medium">Welcome to Vega! 🚀</h2>
       <p className="mb-4 text-xs text-gray-600">
-        We just launched today and would love your support! 🙏
+        Your AI observability platform is ready to go! 🎉
       </p>
-      <a
-        href="https://www.producthunt.com/leaderboard/daily/2024/8/22"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=475050&theme=light"
-          alt="Helicone&#0032;AI - Open&#0045;source&#0032;LLM&#0032;Observability&#0032;for&#0032;Developers | Product Hunt"
-          width="180"
-          height="54"
-        />
-      </a>
     </div>
   );
 };
@@ -147,7 +102,7 @@ export const ProducthuntLaunchPromoCard: React.FC<{
   return (
     <div>
       <div className="flex w-full items-center justify-between">
-        <h2 className="mb-4 text-sm font-medium">Launch Promo 🎉</h2>
+        <h2 className="mb-4 text-sm font-medium">Welcome to Vega! 🚀</h2>
         <ArrowUpRightIcon
           className="mb-4 h-4 w-4 cursor-pointer text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200"
           onClick={() => setOpen(true)}
@@ -155,24 +110,8 @@ export const ProducthuntLaunchPromoCard: React.FC<{
       </div>
 
       <p className="mb-4 text-xs text-gray-600">
-        Get $500 in credit when you upgrade to Growth today. Use code{" "}
-        <span className="font-semibold text-[#FF6154] dark:text-white">
-          PHUNT500
-        </span>{" "}
+        Your AI observability platform is ready to help you build better AI applications.
       </p>
-      <a
-        href="https://www.producthunt.com/leaderboard/daily/2024/8/22"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=475050&theme=light"
-          alt="Helicone&#0032;AI - Open&#0045;source&#0032;LLM&#0032;Observability&#0032;for&#0032;Developers | Product Hunt"
-          width="180"
-          height="54"
-        />
-      </a>
     </div>
   );
 };

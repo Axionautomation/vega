@@ -37,7 +37,7 @@ const HeliconeKeyTable = ({
           <KeyIcon className="mx-auto h-8 w-8 text-muted-foreground" />
         </div>
         <span className="mt-2 block text-xs font-medium">
-          Click here to generate a Helicone key
+          Click here to generate a Vega by Axion key
         </span>
       </button>
     );

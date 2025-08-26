@@ -27,19 +27,19 @@ const NavBarV2 = (props: NavBarV2Props) => {
         >
           <div className="flex items-center">
             <Link href="/" className="-m-1.5">
-              <span className="sr-only">Helicone</span>
+              <span className="sr-only">Vega by Axion</span>
               <Image
                 className="dark:hidden"
-                src={"/static/logo.svg"}
-                alt="Helicone - Open-source LLM observability and monitoring platform for developers"
+                src={"/static/vega-logo-simple.svg"}
+                alt="Vega by Axion - Open-source LLM observability and monitoring platform for developers"
                 height={150}
                 width={150}
                 priority={true}
               />
               <Image
                 className="hidden dark:block"
-                src={"/static/logo-white.svg"}
-                alt="Helicone - Open-source LLM observability and monitoring platform for developers"
+                src="/static/vega-logo-white.svg"
+                alt="Vega by Axion - Open-source LLM observability and monitoring platform for developers"
                 height={100}
                 width={100}
                 priority={true}
@@ -50,13 +50,13 @@ const NavBarV2 = (props: NavBarV2Props) => {
             <SolutionsButton />
 
             <Link
-              href="https://docs.helicone.ai/"
+              href="/docs"
               className="flex flex-row items-center rounded-md px-3 py-1.5 font-medium text-gray-700 hover:text-black focus:outline-none dark:text-gray-300 dark:hover:text-white"
             >
               Docs
             </Link>
             <Link
-              href="https://helicone.ai/pricing"
+              href="/pricing"
               className="flex flex-row items-center rounded-md px-3 py-1.5 font-medium text-gray-700 hover:text-black focus:outline-none dark:text-gray-300 dark:hover:text-white"
             >
               Pricing
@@ -148,13 +148,13 @@ const NavBarV2 = (props: NavBarV2Props) => {
             <div>
               <div className="flex items-center justify-between gap-x-6">
                 <a href="#" className="-m-1.5 p-1.5">
-                  <span className="sr-only">Helicone</span>
+                  <span className="sr-only">Vega</span>
                   <Image
                     className="block rounded-md"
-                    src="/assets/landing/helicone.webp"
+                    src="/static/vega-logo-simple.svg"
                     width={150}
                     height={150 / (1876 / 528)}
-                    alt="Helicone-full-logo"
+                    alt="Vega-full-logo"
                   />
                 </a>
 
@@ -171,15 +171,13 @@ const NavBarV2 = (props: NavBarV2Props) => {
                 <div className="-my-6">
                   <div className="flex flex-col space-y-8 py-6">
                     <Link
-                      href="https://helicone.ai/pricing"
+                      href="/pricing"
                       className="text-md font-semibold text-gray-900 dark:text-gray-300"
                     >
                       Pricing
                     </Link>
                     <Link
-                      href="https://docs.helicone.ai/"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href="/docs"
                       className="text-md font-semibold text-gray-900 dark:text-gray-300"
                     >
                       Documentation
@@ -191,7 +189,7 @@ const NavBarV2 = (props: NavBarV2Props) => {
                       Roadmap
                     </Link>
                     <Link
-                      href="https://github.com/Helicone/helicone"
+                      href="https://github.com/vega-ai/vega"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-md font-semibold text-gray-900 dark:text-gray-300"

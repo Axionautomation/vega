@@ -234,28 +234,16 @@ const AuthForm = (props: AuthFormProps) => {
       >
         <div className="relative z-20">
           <div className="flex items-center justify-between gap-4">
-            <Link href="https://www.helicone.ai/" className="flex">
+            <Link href="/" className="flex">
               <Image
-                src={"/static/logo-no-border.png"}
-                alt="Helicone - Open-source LLM observability and monitoring platform for developers."
+                src={"/static/vega-logo-simple.svg"}
+                alt="Vega by Axion - Open-source LLM observability and monitoring platform for developers."
                 height={100}
                 width={100}
                 priority={true}
               />
             </Link>
-            <a
-              href="https://www.producthunt.com/posts/helicone-ai"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center"
-            >
-              <Image
-                src="/static/product-of-the-day.svg"
-                alt="#1 Product of the Day"
-                width={120}
-                height={26}
-              />
-            </a>
+
           </div>
         </div>
 
@@ -264,7 +252,7 @@ const AuthForm = (props: AuthFormProps) => {
           <div className="absolute inset-0 z-10 transition-opacity duration-300">
             <Image
               src={selectedImage}
-              alt="Helicone Featured Image"
+              alt="Vega by Axion Featured Image"
               fill
               style={{ objectFit: "cover" }}
               className="h-full w-full"
@@ -329,10 +317,10 @@ const AuthForm = (props: AuthFormProps) => {
         <div className="w-full max-w-md">
           {/* Mobile Logo */}
           <div className="mb-8 flex justify-center md:hidden">
-            <Link href="https://www.helicone.ai/" className="flex">
+            <Link href="/" className="flex">
               <Image
-                src={"/static/logo.svg"}
-                alt="Helicone"
+                src={"/static/vega-logo-simple.svg"}
+                alt="Vega by Axion"
                 height={80}
                 width={80}
                 priority={true}
@@ -360,7 +348,7 @@ const AuthForm = (props: AuthFormProps) => {
               </p>
             ) : (
               <p className="mt-2 text-sm text-gray-600">
-                New to Helicone?{" "}
+                New to Vega by Axion?{" "}
                 <Link
                   href={"/signup"}
                   className="text-sky-500 hover:text-sky-700"
@@ -537,7 +525,7 @@ const AuthForm = (props: AuthFormProps) => {
 
           {customerPortalContent && (
             <div className="mt-8 text-center text-xs italic text-gray-500">
-              Powered by Helicone
+              Powered by Vega by Axion
             </div>
           )}
         </div>

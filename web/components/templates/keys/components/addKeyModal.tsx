@@ -206,7 +206,7 @@ const AddKeyModal = (props: AddKeyModalProps) => {
       ) : (
         <div className="flex w-[400px] flex-col space-y-4">
           <h1 className="text-lg font-semibold text-gray-900 dark:text-gray-100">
-            Your Helicone Key
+            Your Vega by Axion Key
           </h1>
           <p className="text-sm text-gray-500">
             Please copy this key and store it somewhere safe. You will not be
